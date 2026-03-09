@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Chat</title>
+</head>
+<body>
+
+    <h1>This page belongs to EDIT text</h1>
+
+    <form  method="POST" action="/chats/<%= data._id %>?_method=PUT">
+        <textarea name="msg"><%= data.msg %></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>
